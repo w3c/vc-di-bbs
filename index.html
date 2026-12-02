@@ -1546,8 +1546,8 @@ credential while the |holder_secret|, |prover_nym| and |secret_prover_blind| are
 kept for later use by the holder and are never disclosed.
           </li>
           <li>
-The issuer receives the holders request for a credential with a bound pseudonym,
-|featureOption| equals `"pseudonym"`, along with the |commitment_with_proof|.
+The issuer receives the holder's request for a credential with a bound pseudonym,
+|featureOption| equals `"holder_binding_pseudonym"`, along with the |commitment_with_proof|.
 The issuer uses the procedures in this specification and generates a
 cryptographically random value for the |signer_nym_entropy| and uses the
 "Blind Issuance" operation from [[CFRG-Pseudonym-BBS-Signature]] to produce the
